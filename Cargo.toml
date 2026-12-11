@@ -29,7 +29,7 @@ include = [
 gstreamer = { version = "0.25", features = ["v1_16"] }
 gstreamer-base = { version = "0.25", features = ["v1_16"] }
 futures = "0.3"
-walkdir = "2"
+walkdir = "3"
 anyhow = "1"
 clap = { version = "4", features = ["cargo"] }
 serde = { version = "1.0", features = ["derive"] }
