@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.6.5
+
+### Fixes
+
+* update rust crate walkdir to v3
+
+### Dependencies
+
+* update dependencies
+
 ## 1.6.4
 
 ### Dependencies
