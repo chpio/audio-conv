@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.6.6
+
+### Dependencies
+
+* update dependencies
+
 ## 1.6.5
 
 ### Fixes
